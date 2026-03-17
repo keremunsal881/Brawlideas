@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Brawl Stars Ultimate Site</title>
+
+<style>
+body {
+    background: linear-gradient(black, purple);
+    color: white;
+    font-family: Arial;
+    text-align: center;
+}
+
+h1 {
+    color: #ffcc00;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px #ffcc00; }
+    to { text-shadow: 0 0 25px #ff9900; }
+}
+
+input {
+    padding: 10px;
+    width: 250px;
+    border-radius: 10px;
+    border: none;
+    margin-bottom: 20px;
+    outline: none;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background: #222;
+    margin: 8px;
+    padding: 12px;
+    border-radius: 12px;
+    width: 140px;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeIn 0.6s forwards;
+    transition: 0.3s;
+}
+
+.card:hover {
+    background: #444;
+    transform: scale(1.1) rotate(2deg);
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+</style>
+
+</head>
+<body>
+
+<h1>🔥 BRAWL STARS 🔥</h1>
+
+<input type="text" id="search" placeholder="Karakter ara..." onkeyup="search()">
+
+<div class="container" id="container">
+
+<div class="card">Crow</div>
+<div class="card">Chester</div>
+<div class="card">Frank</div>
+<div class="card">Edgar</div>
+<div class="card">Jessie</div>
+<div class="card">Darryl</div>
+<div class="card">Dynamike</div>
+<div class="card">Piper</div>
+<div class="card">Tara</div>
+<div class="card">Surge</div>
+<div class="card">Rico</div>
+<div class="card">Colt</div>
+<div class="card">Chuck</div>
+<div class="card">Carl</div>
+<div class="card">Angelo</div>
+<div class="card">Jacky</div>
+<div class="card">Pam</div>
+<div class="card">Buzz</div>
+<div class="card">Stu</div>
+<div class="card">8-Bit</div>
+<div class="card">Mico</div>
+<div class="card">Nani</div>
+<div class="card">Colette</div>
+<div class="card">Byron</div>
+<div class="card">Melodie</div>
+<div class="card">Larry & Lawrie</div>
+<div class="card">Berry</div>
+<div class="card">El Primo</div>
+<div class="card">Poco</div>
+<div class="card">Shelly</div>
+<div class="card">Bull</div>
+<div class="card">Nita</div>
+<div class="card">Penny</div>
+<div class="card">Ash</div>
+<div class="card">Brock</div>
+<div class="card">Rosa</div>
+<div class="card">Barley</div>
+<div class="card">Sam</div>
+<div class="card">Eve</div>
+<div class="card">Bea</div>
+<div class="card">Belle</div>
+<div class="card">Maisie</div>
+<div class="card">Draco</div>
+<div class="card">Tick</div>
+<div class="card">Gus</div>
+<div class="card">Lily</div>
+<div class="card">Otis</div>
+<div class="card">Lola</div>
+<div class="card">Emz</div>
+<div class="card">Bibi</div>
+<div class="card">Griff</div>
+<div class="card">Grom</div>
+<div class="card">Bonnie</div>
+<div class="card">Gale</div>
+<div class="card">Mandy</div>
+<div class="card">Hank</div>
+<div class="card">Pearl</div>
+<div class="card">Mortis</div>
+<div class="card">Gene</div>
+<div class="card">Max</div>
+<div class="card">Mr. P</div>
+<div class="card">Sprout</div>
+<div class="card">Squeak</div>
+<div class="card">Lou</div>
+<div class="card">Ruffs</div>
+<div class="card">Fang</div>
+<div class="card">Janet</div>
+<div class="card">Buster</div>
+<div class="card">Gray</div>
+<div class="card">R-T</div>
+<div class="card">Willow</div>
+<div class="card">Doug</div>
+<div class="card">Charlie</div>
+<div class="card">Spike</div>
+<div class="card">Leon</div>
+<div class="card">Sandy</div>
+<div class="card">Amber</div>
+<div class="card">Meg</div>
+<div class="card">Cordelius</div>
+<div class="card">Kit</div>
+
+</div>
+
+<script>
+function search() {
+    let input = document.getElementById("search").value.toLowerCase();
+    let cards = document.getElementsByClassName("card");
+
+    for (let i = 0; i < cards.length; i++) {
+        let text = cards[i].innerText.toLowerCase();
+        if (text.includes(input)) {
+            cards[i].style.display = "block";
+        } else {
+            cards[i].style.display = "none";
+        }
+    }
+}
+</script>
+
+</body>
+</html>
